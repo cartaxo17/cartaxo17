@@ -1,6 +1,6 @@
 ## 🔐 Olá, meu nome é Fernando !
 
-Sou Analista de Redes e Cibersegurança Júnior, formado em Análise e Desenvolvimento de Sistemas e atualmente cursando pós-graduação em Computação Forense e Segurança da Informação. Tenho experiência no monitoramento e administração de redes, suporte na configuração de dispositivos, identificação de vulnerabilidades e análise de incidentes, sempre aplicando boas práticas de segurança da informação para manter a estabilidade e proteção dos sistemas.
+Sou Analista de Redes e Cibersegurança Pleno, formado em Análise e Desenvolvimento de Sistemas e atualmente cursando pós-graduação em Computação Forense e Segurança da Informação. Tenho experiência no monitoramento e administração de redes, suporte na configuração de dispositivos, identificação de vulnerabilidades e análise de incidentes, sempre aplicando boas práticas de segurança da informação para manter a estabilidade e proteção dos sistemas.
 
 Minha stack envolve redes, segurança da informação, análise de incidentes, monitoramento de infraestrutura e suporte a ambientes corporativos, utilizando ferramentas e práticas voltadas para proteção, diagnóstico e melhoria contínua da infraestrutura de TI.
 
